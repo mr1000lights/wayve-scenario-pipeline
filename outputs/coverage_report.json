@@ -1,0 +1,38 @@
+{
+  "total_scenes": 2,
+  "clean_scenes_available_for_training": 1,
+  "flagged_scenes_excluded_or_needing_review": 1,
+  "location_distribution_all": {
+    "singapore-onenorth": 1,
+    "boston-seaport": 1
+  },
+  "maneuver_time_coverage_seconds_and_pct": {
+    "cruise": {
+      "seconds": 24.4,
+      "pct_of_dataset": 63.6
+    },
+    "turn_left": {
+      "seconds": 7.6,
+      "pct_of_dataset": 19.9
+    },
+    "lane_change_left": {
+      "seconds": 3.3,
+      "pct_of_dataset": 8.5
+    },
+    "lane_change_right": {
+      "seconds": 3.1,
+      "pct_of_dataset": 8.0
+    }
+  },
+  "description_keyword_sanity_check": {
+    "detected": 1,
+    "not_detected": 0,
+    "ambiguous": 1
+  },
+  "quality_issue_totals": {
+    "timestamp_monotonicity_violations": 0,
+    "duplicate_camera_frames": 0,
+    "scenes_with_ego_pose_gaps": 1,
+    "scenes_with_sync_issues": 0
+  }
+}

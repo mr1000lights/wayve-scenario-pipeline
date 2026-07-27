@@ -1,0 +1,12 @@
+# Real nuScenes + CAN bus data - large, and redistribution isn't permitted
+# under the nuScenes Terms of Use. Anyone cloning this repo should download
+# their own copy from nuscenes.org (see README).
+data/raw/
+
+# Generated/intermediate outputs - regenerate via `python pipeline.py`
+data/processed/*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store

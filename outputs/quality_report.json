@@ -1,0 +1,36 @@
+{
+  "summary": {
+    "total_scenes": 2,
+    "flagged_scenes": 1,
+    "clean_scenes": 1,
+    "flagged_scene_ids": [
+      "scene-0061"
+    ],
+    "issue_totals": {
+      "timestamp_monotonicity_violations": 0,
+      "duplicate_camera_frames": 0,
+      "scenes_with_ego_pose_gaps": 1,
+      "scenes_with_sync_issues": 0
+    }
+  },
+  "per_scene": {
+    "scene-0061": {
+      "timestamp_monotonicity_violations": 0,
+      "duplicate_camera_frames": 0,
+      "ego_pose_gap_count": 2,
+      "ego_pose_max_gap_s": 0.1,
+      "speed_outliers": 0,
+      "yaw_rate_outliers": 0,
+      "flagged": true
+    },
+    "scene-0103": {
+      "timestamp_monotonicity_violations": 0,
+      "duplicate_camera_frames": 0,
+      "ego_pose_gap_count": 0,
+      "ego_pose_max_gap_s": 0.0,
+      "speed_outliers": 0,
+      "yaw_rate_outliers": 0,
+      "flagged": false
+    }
+  }
+}
